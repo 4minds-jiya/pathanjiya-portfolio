@@ -7,7 +7,7 @@ window.PORTFOLIO = {
   location: 'Mahesana, Gujarat, India · Open to Relocation & Remote',
   email: 'pathanjiya889@gmail.com',
   accent: '#ed2444',
-  portrait: 'assets/portrait.svg',
+  portrait: 'assets/portfoliyo_img.png',
   alternatePortrait: '',
   links: {
     whatsapp: '',
